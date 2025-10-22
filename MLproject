@@ -1,0 +1,19 @@
+name: yolo-face-detection
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      data_dir:    {type: str, default: "/Volumes/dghan_test/image/image_test/20251022"}
+      output_dir:  {type: str, default: "/Volumes/dghan_test/image/image_test/20251022/output"}
+      confidence:  {type: float, default: 0.3}
+      iou_thresh:  {type: float, default: 0.45}
+      max_det:     {type: int, default: 500}
+    command: >
+      python run_yolo_face.py
+      --data_dir {data_dir}
+      --output_dir {output_dir}
+      --confidence {confidence}
+      --iou_thresh {iou_thresh}
+      --max_det {max_det}

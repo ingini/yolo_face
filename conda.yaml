@@ -1,0 +1,14 @@
+name: yolo-face-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - mlflow>=2.10
+      - ultralytics>=8.2.0
+      - opencv-python>=4.8.0
+      - tqdm>=4.66.0
+      - pandas>=2.2.0
+      - matplotlib>=3.8.0
